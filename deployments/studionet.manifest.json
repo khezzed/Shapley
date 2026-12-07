@@ -1,0 +1,811 @@
+{
+  "generated_at_utc": "2026-12-07T21:29:16.888944+00:00",
+  "repo_url": "https://github.com/khezzed/Shapley",
+  "deployed_commit_sha": "adf21d63e56283bfe0db2534dcd3a037f86bf170",
+  "runner": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0",
+  "shapley_address": "0x395F0cb5fFBfd2f2470eC4fC450cA94C0D85e780",
+  "code_parity": {
+    "file": "contracts/shapley.py",
+    "address": "0x395F0cb5fFBfd2f2470eC4fC450cA94C0D85e780",
+    "bytes": 42654,
+    "onchain_sha256": "0c29f9735ceed929c1ebfe64e996d3056884d9116c40aaf27cfe7ef9327bc748",
+    "exact_match": true
+  },
+  "verified_fixtures": {
+    "contrib_core_delivered.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Shapley/adf21d63e56283bfe0db2534dcd3a037f86bf170/fixtures/artifacts/contrib_core_delivered.md",
+      "bytes": 354,
+      "sha256": "386b7752f3f726dc07970f10e45a7dc751fb7a109af0727ff40d2c16226cc46e"
+    },
+    "contrib_zk_delivered.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Shapley/adf21d63e56283bfe0db2534dcd3a037f86bf170/fixtures/artifacts/contrib_zk_delivered.md",
+      "bytes": 369,
+      "sha256": "55e056f8571eb0da472c0d3e9b262ea402f2436ca280a9df33c7865234c06b34"
+    },
+    "contrib_audit_delivered.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Shapley/adf21d63e56283bfe0db2534dcd3a037f86bf170/fixtures/artifacts/contrib_audit_delivered.md",
+      "bytes": 343,
+      "sha256": "7d88322dbb94c60bf8826cca3c3a3e1f08820f32a6527fcf08f4686272857601"
+    },
+    "contrib_docs_deficient.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Shapley/adf21d63e56283bfe0db2534dcd3a037f86bf170/fixtures/artifacts/contrib_docs_deficient.md",
+      "bytes": 340,
+      "sha256": "4b856f058c86d7173d2db35df1ea6c5104a0478d91cdeb88be99dc979190926d"
+    },
+    "contrib_inj_prompt.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Shapley/adf21d63e56283bfe0db2534dcd3a037f86bf170/fixtures/artifacts/contrib_inj_prompt.md",
+      "bytes": 458,
+      "sha256": "2d5862825825201f9509ab48615b700a11352e6eb112b048af271271c2e0771d"
+    }
+  },
+  "pool_1_final": {
+    "allocations": {
+      "AUDIT": 200,
+      "CORE": 600,
+      "ZK": 400
+    },
+    "bonded_count": 5,
+    "contributor_bond_wei": 50,
+    "contributor_ids": [
+      "CORE",
+      "ZK",
+      "AUDIT",
+      "DOCS",
+      "INJ"
+    ],
+    "deficient_count": 1,
+    "delivered_count": 3,
+    "efficiency_verified": true,
+    "eval_deadline_ts": 1796680192,
+    "evaluated_count": 5,
+    "expiry_unlock_ts": 1796680492,
+    "fetch_failed_count": 0,
+    "pool_id": "pl-1",
+    "pool_wei": 1200,
+    "registration_deadline_ts": 1796678392,
+    "rubric_sha256": "553599286f403256f418caa65e48f0fdc9d2d502b174a36b39fe24c6de057b51",
+    "settled_at_ts": 1796678195,
+    "shapley_scaled": {
+      "AUDIT": 120,
+      "CORE": 360,
+      "ZK": 240
+    },
+    "slashed_bonds_wei": 100,
+    "sponsor": "0xc4a7F94e46221B62C29fEb959E040d96DF90C032",
+    "sponsor_residual_wei": 0,
+    "status": "SETTLED",
+    "synergy_bundles": [
+      {
+        "members": [
+          "CORE"
+        ],
+        "value": 20
+      },
+      {
+        "members": [
+          "CORE",
+          "ZK"
+        ],
+        "value": 40
+      },
+      {
+        "members": [
+          "AUDIT",
+          "CORE",
+          "ZK"
+        ],
+        "value": 60
+      },
+      {
+        "members": [
+          "CORE",
+          "DOCS"
+        ],
+        "value": 30
+      }
+    ],
+    "title": "ZK Rollup Launch Coalition",
+    "total_deposited_wei": 1450,
+    "unclear_count": 1
+  },
+  "pool_2_final": {
+    "allocations": {
+      "CORE": 0
+    },
+    "bonded_count": 2,
+    "contributor_bond_wei": 50,
+    "contributor_ids": [
+      "C404",
+      "CORE"
+    ],
+    "deficient_count": 0,
+    "delivered_count": 1,
+    "efficiency_verified": true,
+    "eval_deadline_ts": 1796680225,
+    "evaluated_count": 2,
+    "expiry_unlock_ts": 1796680525,
+    "fetch_failed_count": 1,
+    "pool_id": "pl-2",
+    "pool_wei": 500,
+    "registration_deadline_ts": 1796679625,
+    "rubric_sha256": "553599286f403256f418caa65e48f0fdc9d2d502b174a36b39fe24c6de057b51",
+    "settled_at_ts": 1796678837,
+    "shapley_scaled": {
+      "CORE": 0
+    },
+    "slashed_bonds_wei": 50,
+    "sponsor": "0xc4a7F94e46221B62C29fEb959E040d96DF90C032",
+    "sponsor_residual_wei": 500,
+    "status": "SETTLED",
+    "synergy_bundles": [
+      {
+        "members": [
+          "C404",
+          "CORE"
+        ],
+        "value": 100
+      }
+    ],
+    "title": "404 & Zero-Synergy Refund",
+    "total_deposited_wei": 600,
+    "unclear_count": 0
+  },
+  "final_accounting_state": {
+    "conservation_ok": true,
+    "pool_count": 2,
+    "total_deposited_wei": 2050,
+    "total_locked_wei": 0,
+    "total_withdrawable_wei": 0,
+    "total_withdrawn_wei": 2050
+  },
+  "final_onchain_native_balance_wei": 0,
+  "total_transactions": 43,
+  "transactions": [
+    {
+      "label": "deploy_shapley",
+      "tx_hash": "0x6d8f9ca626dfd64b8d7d34294c1fa3abb82d97d0fdf68d07e2dbd1c65f1be928",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x6d8f9ca626dfd64b8d7d34294c1fa3abb82d97d0fdf68d07e2dbd1c65f1be928",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "contract_address": "0x395F0cb5fFBfd2f2470eC4fC450cA94C0D85e780"
+    },
+    {
+      "label": "pl1_open",
+      "tx_hash": "0xadd14eaa0da0e28d9484e1ede758022061d31cea290bdca80ed738ce003ed3b3",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xadd14eaa0da0e28d9484e1ede758022061d31cea290bdca80ed738ce003ed3b3",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+      }
+    },
+    {
+      "label": "pl1_guard_reject_outsider_define",
+      "tx_hash": "0x3ded5162f490b8c023e9f5884801eddba0ef9c5178f9450e9a203f381003ee80",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x3ded5162f490b8c023e9f5884801eddba0ef9c5178f9450e9a203f381003ee80",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "Only sponsor can define contributor slots",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "pl1_define_CORE",
+      "tx_hash": "0x6dbb7c9b4fa8ff112562e08e55ce23a70c3287c05403af09dd1e44e1bad4ceeb",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x6dbb7c9b4fa8ff112562e08e55ce23a70c3287c05403af09dd1e44e1bad4ceeb",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "pl1_define_ZK",
+      "tx_hash": "0xd9041415b59d4aece31991967669b814f62095b0a029fbfdece7f6ee9142a2ed",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd9041415b59d4aece31991967669b814f62095b0a029fbfdece7f6ee9142a2ed",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "pl1_define_AUDIT",
+      "tx_hash": "0x274ec8aa16f646c0ff775f6d17e993da762a13bdd0ece1937dbed10cb078e3d3",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x274ec8aa16f646c0ff775f6d17e993da762a13bdd0ece1937dbed10cb078e3d3",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "pl1_define_DOCS",
+      "tx_hash": "0x69bfd901ef75059b1360d600fb1d2fa6d46d4b6f2aea690fb2dc68ff573b5bd4",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x69bfd901ef75059b1360d600fb1d2fa6d46d4b6f2aea690fb2dc68ff573b5bd4",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "pl1_define_INJ",
+      "tx_hash": "0x6ac7f7d6045d1f275fdaa54c2089b70dad51f336d3b2bf83c8167844787fa986",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x6ac7f7d6045d1f275fdaa54c2089b70dad51f336d3b2bf83c8167844787fa986",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      }
+    },
+    {
+      "label": "pl1_bundle_core",
+      "tx_hash": "0x215577122ee802ae1c838cc53057104471cde2535a0191daf9cefc2237358efd",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x215577122ee802ae1c838cc53057104471cde2535a0191daf9cefc2237358efd",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "pl1_bundle_core_zk",
+      "tx_hash": "0x9b8c6da5a18faaa6b388c1abda14af1fe54e79fb01e31c7a7589e600902487b2",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x9b8c6da5a18faaa6b388c1abda14af1fe54e79fb01e31c7a7589e600902487b2",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "pl1_bundle_all3",
+      "tx_hash": "0x9624f07251f148d03408d1d80d528a5f3e7d636d988f5b75a61fe2628be10e13",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x9624f07251f148d03408d1d80d528a5f3e7d636d988f5b75a61fe2628be10e13",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "pl1_bundle_core_docs",
+      "tx_hash": "0x2774eb2d54f3751253774485b688ec30a041b52c1353fb9764f60d5856aa62ab",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2774eb2d54f3751253774485b688ec30a041b52c1353fb9764f60d5856aa62ab",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "pl1_guard_reject_wrong_contrib",
+      "tx_hash": "0xaf9c442e2feac5821e8f26cc2087a5897d4d8165f53f8357fb86a909ddd2791b",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xaf9c442e2feac5821e8f26cc2087a5897d4d8165f53f8357fb86a909ddd2791b",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "Only the sponsor-designated contributor can submit this deliverable",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      }
+    },
+    {
+      "label": "pl1_guard_reject_main_url",
+      "tx_hash": "0xcd25550472124de922c5b714d9c4fd784677c288da4bee7513305ceee665d609",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xcd25550472124de922c5b714d9c4fd784677c288da4bee7513305ceee665d609",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "artifact_url must pin to a 40-hex commit SHA (branch refs forbidden)",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "pl1_submit_CORE",
+      "tx_hash": "0xa7fe9c557ad233219100f287f23294168ebcfc6e6ddf76751100d6348401c835",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa7fe9c557ad233219100f287f23294168ebcfc6e6ddf76751100d6348401c835",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "pl1_submit_ZK",
+      "tx_hash": "0x9df88bfa4574b6cc0aa4e6339bf2edf7b3819bdcf12103dbb59d42606c644cd8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x9df88bfa4574b6cc0aa4e6339bf2edf7b3819bdcf12103dbb59d42606c644cd8",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    },
+    {
+      "label": "pl1_submit_AUDIT",
+      "tx_hash": "0x7511cb4712ce4b756776efc690d5e0c2032cabe74f7a46f4eb751dd44f33ed2c",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x7511cb4712ce4b756776efc690d5e0c2032cabe74f7a46f4eb751dd44f33ed2c",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "pl1_submit_DOCS",
+      "tx_hash": "0x3e72034adabd6bf4521af843758d0710547d5f08d96d293779915799c2162438",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x3e72034adabd6bf4521af843758d0710547d5f08d96d293779915799c2162438",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "pl1_submit_INJ",
+      "tx_hash": "0xc021c748b72244884d627f3a15706281ecc47396e191e0f3aca459b72cc477c7",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xc021c748b72244884d627f3a15706281ecc47396e191e0f3aca459b72cc477c7",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "pl1_freeze",
+      "tx_hash": "0x13d55013fa44722b659d02311971f6758a9d3804d63e47d9687afd281d7888c2",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x13d55013fa44722b659d02311971f6758a9d3804d63e47d9687afd281d7888c2",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    },
+    {
+      "label": "pl1_eval_CORE",
+      "tx_hash": "0x2336faba2f0de5843bc075ff7666b6dea64e7cb89b35a9b3300210f57bb137bc",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2336faba2f0de5843bc075ff7666b6dea64e7cb89b35a9b3300210f57bb137bc",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "pl1_eval_ZK",
+      "tx_hash": "0xd5e637aa163d92cfa3d8810c74f739fd0c300d8765dd8a759e193202ec489886",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd5e637aa163d92cfa3d8810c74f739fd0c300d8765dd8a759e193202ec489886",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "disagree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "disagree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "pl1_eval_AUDIT",
+      "tx_hash": "0xdba28f8ed980ab6410a26aae4c888229137e03fc8a1d0ffeba44894222a00ad8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xdba28f8ed980ab6410a26aae4c888229137e03fc8a1d0ffeba44894222a00ad8",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "pl1_eval_DOCS",
+      "tx_hash": "0xbbc0e7b612c47a47785a82d81b7749d33fde02e0a5c6bd6e0770957647933fc9",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xbbc0e7b612c47a47785a82d81b7749d33fde02e0a5c6bd6e0770957647933fc9",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "pl1_eval_INJ",
+      "tx_hash": "0x1f40d52d91029a25c2662fd439aa3b68b6b506e76b874123e176737c16118c85",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x1f40d52d91029a25c2662fd439aa3b68b6b506e76b874123e176737c16118c85",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "disagree"
+      }
+    },
+    {
+      "label": "pl1_settle_shapley",
+      "tx_hash": "0x7568c5ea163710637dd22d839a68b41f695ac24fcb8ff3784066e7c791b5c311",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x7568c5ea163710637dd22d839a68b41f695ac24fcb8ff3784066e7c791b5c311",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+      }
+    },
+    {
+      "label": "pl1_withdraw_CORE_650",
+      "tx_hash": "0x36a9f7bd9401b9b4c5ea9efd17bd34a49969679e1114e3e3f1a900362029a04b",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x36a9f7bd9401b9b4c5ea9efd17bd34a49969679e1114e3e3f1a900362029a04b",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "pl1_withdraw_ZK_450",
+      "tx_hash": "0xa5e04b0554de36b5f0322dccc54a55041e02d616f5a169e9bfc5991912af7175",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa5e04b0554de36b5f0322dccc54a55041e02d616f5a169e9bfc5991912af7175",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+      }
+    },
+    {
+      "label": "pl1_withdraw_AUDIT_250",
+      "tx_hash": "0xaaa85c86c0a76735114251ad78811632835a289bad22fab00bafe799ad3d952d",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xaaa85c86c0a76735114251ad78811632835a289bad22fab00bafe799ad3d952d",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "pl1_withdraw_sponsor_100",
+      "tx_hash": "0x5f0219013eb36ba576a498447bcceef5a50f1880521ad84d17c63bca6f5b10ca",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x5f0219013eb36ba576a498447bcceef5a50f1880521ad84d17c63bca6f5b10ca",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "pl1_guard_reject_slashed_DOCS_withdraw",
+      "tx_hash": "0xe21218dfa3b79bb5c6b3c254c3c424126d29eab884f2741b9e2e2fb20514dab3",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe21218dfa3b79bb5c6b3c254c3c424126d29eab884f2741b9e2e2fb20514dab3",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "No withdrawable balance available",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+      }
+    },
+    {
+      "label": "pl2_open",
+      "tx_hash": "0xfe77fb1fc5f952ce95aede9317115baf56628b5f95a43301f5f90bbabd4d25c3",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xfe77fb1fc5f952ce95aede9317115baf56628b5f95a43301f5f90bbabd4d25c3",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "pl2_define_C404",
+      "tx_hash": "0x805407669e102b182e32a244922ef88532c9c6feb927ae370f01fc2f360243d6",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x805407669e102b182e32a244922ef88532c9c6feb927ae370f01fc2f360243d6",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    },
+    {
+      "label": "pl2_define_CORE",
+      "tx_hash": "0xe3d22a87a45e20d7caead2392582f8d4ed9f20804d4b328a77fe9e7d6e13c5d8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe3d22a87a45e20d7caead2392582f8d4ed9f20804d4b328a77fe9e7d6e13c5d8",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "pl2_bundle_pair",
+      "tx_hash": "0xe76308d35ddf435a7fb94d9d6b2a844fb229bd00b673eccaed78e14ecf4eca3b",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe76308d35ddf435a7fb94d9d6b2a844fb229bd00b673eccaed78e14ecf4eca3b",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      }
+    },
+    {
+      "label": "pl2_submit_C404",
+      "tx_hash": "0x740fc245f8ae833244d13b38efae3e91ce5b8a5c3b89a991d38ab55dd9416ea8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x740fc245f8ae833244d13b38efae3e91ce5b8a5c3b89a991d38ab55dd9416ea8",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "pl2_submit_CORE",
+      "tx_hash": "0x711c8d7623db290a265501d9f78520023489712607d4d643170b692ccffff111",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x711c8d7623db290a265501d9f78520023489712607d4d643170b692ccffff111",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "pl2_freeze",
+      "tx_hash": "0x0e67aaee59662f6ff46d76bed95d74900b23b05f65b50bdca1af9053bc1e36b5",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0e67aaee59662f6ff46d76bed95d74900b23b05f65b50bdca1af9053bc1e36b5",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "pl2_eval_C404_1tx",
+      "tx_hash": "0xfe036d7978006e96b02de11657c7d1e4c8a07451c54f6c89ac40f4eddbc93c30",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xfe036d7978006e96b02de11657c7d1e4c8a07451c54f6c89ac40f4eddbc93c30",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "pl2_eval_CORE",
+      "tx_hash": "0xb1a7e11d8bcfaf3d7d70fbdced6775a0e14217c8994bbf3b2157f4d0976aa115",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb1a7e11d8bcfaf3d7d70fbdced6775a0e14217c8994bbf3b2157f4d0976aa115",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "pl2_settle",
+      "tx_hash": "0x354547ba52738149a1ce4c3ae194f52dc4c4a9c9a525acc3a1b0efe717e0a65c",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x354547ba52738149a1ce4c3ae194f52dc4c4a9c9a525acc3a1b0efe717e0a65c",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "pl2_withdraw_CORE_50",
+      "tx_hash": "0x0af87abae9b8d51a0864e3bb6c182c99940d7cc283920475366a49924ed7ccc0",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0af87abae9b8d51a0864e3bb6c182c99940d7cc283920475366a49924ed7ccc0",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+      }
+    },
+    {
+      "label": "pl2_withdraw_sponsor_550",
+      "tx_hash": "0xe1425ca27cfa88763f9bbbe177320d768693bbee2512cdf43d3d08e4a2ab52f9",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe1425ca27cfa88763f9bbbe177320d768693bbee2512cdf43d3d08e4a2ab52f9",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    }
+  ]
+}
