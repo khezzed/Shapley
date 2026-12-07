@@ -1,0 +1,9 @@
+[project]
+name = "shapley"
+version = "0.1.0"
+description = "Evidence-Weighted Cooperative Shapley-Value Revenue Split Intelligent Contract on GenLayer"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests/direct"]
+addopts = "-ra"
